@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>18. Jobmesse Dortmund — Exhibitor Directory · 2026</title>
+<meta name="description" content="Companion directory for the 18th Jobmesse Dortmund, April 18–19 2026. 70+ exhibiting companies with direct links and logos." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://logo.clearbit.com" crossorigin>
+<link rel="preconnect" href="https://icons.duckduckgo.com" crossorigin>
+<link rel="preconnect" href="https://www.google.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300;9..144,400;9..144,600;9..144,800;9..144,900&family=JetBrains+Mono:wght@400;500;700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#11140f;
+    --paper:#f3eee3;
+    --paper-2:#e7dfcd;
+    --paper-3:#ffffff;
+    --accent:#c73a1d;
+    --accent-2:#1a2c5b;
+    --gold:#b88a2c;
+    --line:rgba(17,20,15,.14);
+    --muted:#5d5a4f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter Tight',system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.5;
+    overflow-x:hidden;
+    background-image:
+      radial-gradient(circle at 15% 5%, rgba(199,58,29,.05) 0%, transparent 40%),
+      radial-gradient(circle at 85% 95%, rgba(26,44,91,.04) 0%, transparent 40%);
+  }
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    pointer-events:none;z-index:1;opacity:.28;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  /* ---------- masthead ---------- */
+  .masthead{padding:24px 5vw 0;position:relative;z-index:2}
+  .rule-top{
+    display:flex;justify-content:space-between;align-items:center;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted);padding-bottom:14px;border-bottom:3px double var(--ink);
+    gap:20px;flex-wrap:wrap;
+  }
+  .rule-top .left{display:flex;align-items:center;gap:12px}
+
+  .filter-group{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-shrink:0;
+  }
+  .city-select{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--ink);
+    background:var(--paper-3);
+    border:1px solid var(--ink);
+    border-radius:2px;
+    padding:9px 32px 9px 14px;
+    cursor:pointer;
+    outline:none;
+    appearance:none;
+    -webkit-appearance:none;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'><path d='M1 3 L5 7 L9 3' stroke='%2311140f' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat:no-repeat;
+    background-position:right 12px center;
+    transition:border-color .2s, box-shadow .2s;
+    max-width:160px;
+  }
+  .city-select:hover{border-color:var(--accent)}
+  .city-select:focus{
+    border-color:var(--accent);
+    box-shadow:0 0 0 3px rgba(199,58,29,.15);
+  }
+  .city-select.active{
+    background-color:var(--accent);
+    color:var(--paper-3);
+    border-color:var(--accent);
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'><path d='M1 3 L5 7 L9 3' stroke='%23ffffff' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  }
+
+  .search-box{
+    display:flex;align-items:center;gap:10px;
+    background:var(--paper-3);
+    border:1px solid var(--ink);
+    border-radius:2px;
+    padding:8px 14px;
+    min-width:240px;
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .search-box:focus-within{
+    box-shadow:0 0 0 3px rgba(199,58,29,.15);
+    border-color:var(--accent);
+  }
+  .search-box svg{
+    width:14px;height:14px;
+    stroke:var(--muted);flex-shrink:0;
+  }
+  .search-box input{
+    flex:1;border:none;outline:none;background:transparent;
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--ink);
+    min-width:0;
+  }
+  .search-box input::placeholder{color:var(--muted);opacity:.7}
+  .search-clear{
+    cursor:pointer;
+    color:var(--muted);
+    font-size:16px;
+    line-height:1;
+    padding:0 2px;
+    opacity:0;pointer-events:none;
+    transition:opacity .2s, color .2s;
+    background:none;border:none;
+  }
+  .search-clear.visible{opacity:1;pointer-events:auto}
+  .search-clear:hover{color:var(--accent)}
+
+  .no-results{
+    grid-column:1 / -1;
+    padding:80px 20px;
+    text-align:center;
+    font-family:'Fraunces',serif;font-style:italic;font-weight:300;
+    font-size:clamp(20px,3vw,32px);
+    color:var(--muted);
+    border-right:1px solid var(--ink);
+    border-bottom:1px solid var(--ink);
+    background:var(--paper-3);
+  }
+  .no-results .count{
+    display:block;
+    font-family:'JetBrains Mono',monospace;font-style:normal;
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--accent);margin-top:12px;
+  }
+
+  @media(max-width:560px){
+    .rule-top{flex-direction:column;align-items:stretch}
+    .rule-top .left{justify-content:space-between}
+    .search-box{min-width:0;width:100%}
+  }
+  .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(199,58,29,.2);animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(199,58,29,0)}}
+
+  .nameplate{padding:56px 0 36px;position:relative}
+  .nameplate-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:24px;
+    margin-bottom:24px;
+  }
+  .kicker{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--accent);
+    display:flex;align-items:center;gap:16px;
+    flex:1;min-width:0;
+  }
+  .kicker::after{content:"";flex:1;height:1px;background:var(--ink);opacity:.3}
+
+  @media(max-width:640px){
+    .nameplate-top{flex-direction:column;align-items:stretch}
+    .kicker{width:100%}
+    .filter-group{width:100%;flex-direction:column;align-items:stretch}
+    .city-select{max-width:none}
+    .search-box{width:100%;min-width:0}
+  }
+
+  h1.title{
+    font-family:'Fraunces',serif;font-weight:900;
+    font-size:clamp(56px,13vw,200px);
+    line-height:.82;letter-spacing:-.045em;
+    font-variation-settings:"opsz" 144, "SOFT" 30;
+  }
+  h1 .italic{font-style:italic;font-weight:300;color:var(--accent);font-variation-settings:"opsz" 144, "SOFT" 100}
+
+  /* ---------- grid ---------- */
+  .grid-wrap{padding:60px 5vw 100px;position:relative;z-index:2}
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:0;
+    border-top:1px solid var(--ink);
+    border-left:1px solid var(--ink);
+  }
+  .card{
+    position:relative;
+    background:var(--paper-3);
+    border-right:1px solid var(--ink);
+    border-bottom:1px solid var(--ink);
+    padding:0;
+    text-decoration:none;color:inherit;
+    display:flex;flex-direction:column;
+    min-height:320px;
+    transition:transform .35s ease, box-shadow .35s ease;
+    overflow:hidden;
+  }
+  .card:hover{
+    transform:scale(1.015);
+    z-index:3;
+    box-shadow:0 16px 40px -12px rgba(17,20,15,.25);
+  }
+
+  /* Colorful accent bar at top of each card, cycles through magazine-style brand colors */
+  .accent-bar{
+    height:6px;
+    background:var(--card-accent, var(--accent));
+  }
+
+  .card-top{
+    padding:16px 20px 0;
+    display:flex;justify-content:space-between;align-items:flex-start;
+  }
+  .card-id{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;letter-spacing:.16em;font-weight:700;
+    color:var(--card-accent, var(--accent));
+    padding:3px 8px;
+    border:1.5px solid var(--card-accent, var(--accent));
+    border-radius:2px;
+  }
+
+  .logo-box{
+    flex:1;
+    display:flex;align-items:center;justify-content:center;
+    padding:24px 20px;
+    background:#fff;
+    position:relative;
+    min-height:140px;
+  }
+  .logo-box img{
+    max-width:80%;
+    max-height:100px;
+    object-fit:contain;
+    filter:drop-shadow(0 1px 2px rgba(0,0,0,.04));
+  }
+  .logo-box .monogram{
+    font-family:'Fraunces',serif;font-weight:800;
+    font-size:56px;
+    color:var(--card-accent, var(--accent-2));
+    letter-spacing:-.03em;
+    font-variation-settings:"opsz" 144;
+    line-height:1;
+  }
+  .logo-box .monogram-sub{
+    position:absolute;bottom:14px;left:0;right:0;
+    text-align:center;
+    font-family:'JetBrains Mono',monospace;
+    font-size:9px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted);
+    opacity:.5;
+  }
+
+  .card-bottom{
+    padding:16px 20px 18px;
+    background:var(--paper-3);
+    border-top:1px solid var(--line);
+  }
+  .card-name{
+    font-family:'Fraunces',serif;font-weight:700;
+    font-size:17px;line-height:1.2;letter-spacing:-.01em;
+    margin-bottom:6px;
+  }
+  .card-addr{
+    color:var(--muted);line-height:1.45;margin-bottom:12px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;letter-spacing:.01em;
+  }
+  .card-cta{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-top:10px;border-top:1px dashed var(--line);
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--card-accent, var(--accent));font-weight:700;
+  }
+  .card-cta-arrow{width:14px;height:14px;transition:transform .35s ease}
+  .card:hover .card-cta-arrow{transform:translate(4px,-4px)}
+
+  .card{opacity:0;transform:translateY(10px);animation:rise .55s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes rise{to{opacity:1;transform:translateY(0)}}
+
+  @media(max-width:720px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .card{min-height:260px}
+    .logo-box{padding:16px 12px;min-height:100px}
+    .logo-box img{max-height:70px}
+    .logo-box .monogram{font-size:40px}
+    .card-name{font-size:14px}
+    .card-bottom{padding:12px}
+    .card-top{padding:12px 12px 0}
+  }
+  @media(max-width:420px){
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="rule-top">
+    <div class="left"><span class="dot"></span></div>
+  </div>
+
+  <div class="nameplate">
+    <div class="nameplate-top">
+      <div class="kicker">The Exhibitor Directory · Spring 2026</div>
+      <div class="filter-group">
+        <select id="cityFilter" class="city-select" aria-label="Filter by city">
+          <option value="">All cities</option>
+        </select>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="searchInput" type="text" placeholder="Search companies…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" aria-label="Clear search">×</button>
+        </div>
+      </div>
+    </div>
+    <h1 class="title">Aussteller<span class="italic">verzeichnis</span></h1>
+  </div>
+</header>
+
+<section class="grid-wrap">
+  <div class="grid" id="grid"></div>
+</section>
+
+
+
+<script>
+  // Each exhibitor has a brand accent color sampled to echo their real-world palette from the paper guide
+  const exhibitors = [
+    {id:"01-EG",name:"Jürgens Automobile",addr:"Wittekindstraße 99, 44139 Dortmund",url:"https://www.mercedes-benz-juergens-dortmund.de",domain:"mercedes-benz-juergens-dortmund.de",color:"#000000"},
+    {id:"02-EG",name:"Kassenärztliche Vereinigung Westfalen-Lippe",addr:"Robert-Schimrigk-Str. 4-6, 44141 Dortmund",url:"https://www.karriere-kvwl.de",domain:"kvwl.de",color:"#8aad3c"},
+    {id:"04-EG",name:"KHS GmbH",addr:"Juchostraße 20, 44143 Dortmund",url:"https://www.khs.com",domain:"khs.com",color:"#2a3138"},
+    {id:"06-EG",name:"SARIA-Gruppe",addr:"Norbert-Rethmann-Platz 1, 59379 Selm",url:"https://www.saria-karriere.de",domain:"saria.com",color:"#d4173a"},
+    {id:"07a-EG",name:"REMONDIS Region West",addr:"Dieselstraße 3, 44805 Bochum",url:"https://www.remondis.de",domain:"remondis.de",color:"#c61a2e"},
+    {id:"07b-EG",name:"Remondis Industrie Service",addr:"Brunnenstraße 138, 44536 Lünen",url:"https://www.remondis-industrie-service.de",domain:"remondis-industrie-service.de",color:"#c61a2e"},
+    {id:"08-EG",name:"Dortmunder Eisenbahn · Captrain",addr:"Warmbreitbandstraße 2, 44145 Dortmund",url:"https://www.captrain.de",domain:"captrain.de",color:"#7cc143"},
+    {id:"09-EG",name:"REWE Dortmund",addr:"Asselner Hellweg 1-3, 44309 Dortmund",url:"https://karriere.rewe-dortmund.de",domain:"rewe.de",color:"#cc0000"},
+    {id:"10-EG",name:"flex | pos",addr:"Lindemannstr. 79, 44137 Dortmund",url:"https://www.flex-pos.de",domain:"flex-pos.de",color:"#5aaf5a"},
+    {id:"11-EG",name:"Caritasverband Dortmund",addr:"Propsteihof 10, 44137 Dortmund",url:"https://karriere.caritas-dortmund.de",domain:"caritas-dortmund.de",color:"#e2000f"},
+    {id:"12-EG",name:"RSA cutting technologies",addr:"Adolph-Kolping-Str. 14, 58239 Schwerte",url:"https://www.rsa.de",domain:"rsa.de",color:"#c8102e"},
+    {id:"14-EG",name:"Jaeger Gruppe",addr:"Bünnerhelfstraße 6-8, 44379 Dortmund",url:"https://www.jaeger-gruppe.de",domain:"jaeger-gruppe.de",color:"#0057a0"},
+    {id:"15-EG",name:"ENERVIE Gruppe",addr:"Platz der Impulse 1, 58093 Hagen",url:"https://www.enervie-gruppe.de",domain:"enervie-gruppe.de",color:"#004c93"},
+    {id:"17-UG",name:"DACHSER SE",addr:"Huckarder Straße 117, 44147 Dortmund",url:"https://www.dachser.com",domain:"dachser.com",color:"#ffd100"},
+    {id:"19-UG",name:"MVZ Prof. Dr. Uhlenbrock",addr:"Parkstraße 41, 59227 Ahlen",url:"https://www.mvz-uhlenbrock.de",domain:"mvz-uhlenbrock.de",color:"#4fa85c"},
+    {id:"21-UG",name:"Borussia Dortmund",addr:"Rheinlanddamm 207-209, 44137 Dortmund",url:"https://www.bvb.de/karriere",domain:"bvb.de",color:"#fde100"},
+    {id:"22-UG",name:"DSW21 / DEW21",addr:"Deggingstraße 40, 44141 Dortmund",url:"https://ausbildung.21.de",domain:"dsw21.de",color:"#e3001b"},
+    {id:"23-UG",name:"WestfalenBahn",addr:"Zimmerstraße 8, 33602 Bielefeld",url:"https://www.westfalenbahn.de",domain:"westfalenbahn.de",color:"#1d4a8a"},
+    {id:"24-UG",name:"BAuA · Arbeitsschutz",addr:"Friedrich-Henkel-Weg 1-25, 44149 Dortmund",url:"https://www.baua.de",domain:"baua.de",color:"#004a8d"},
+    {id:"25-UG",name:"Wasserwerke Westfalen",addr:"Zum Kellerbach 52, 58239 Schwerte",url:"https://www.wasserwerke-westfalen.de",domain:"wasserwerke-westfalen.de",color:"#2c9bd6"},
+    {id:"26-UG",name:"Kath. St. Paulus Gesellschaft",addr:"Johannesstraße 9-17, 44137 Dortmund",url:"https://www.paulus-gesellschaft.de",domain:"paulus-gesellschaft.de",color:"#5fb2d8"},
+    {id:"27-UG",name:"Dortmunder Volksbank",addr:"Betenstraße 10, 44137 Dortmund",url:"https://www.dovoba.de",domain:"dovoba.de",color:"#f04e23"},
+    {id:"28-UG",name:"IT-Center Dortmund",addr:"Otto-Hahn-Straße 19, 44227 Dortmund",url:"https://www.itc-dortmund.de",domain:"itc-dortmund.de",color:"#003d7a"},
+    {id:"29-UG",name:"Hüttenhospital",addr:"Am Marksbach 28, 44269 Dortmund",url:"https://www.huettenhospital.de",domain:"huettenhospital.de",color:"#0e6d3a"},
+    {id:"30-UG",name:"Bundeswehr Karriere",addr:"Ostenhellweg 35, 44135 Dortmund",url:"https://www.bundeswehrkarriere.de",domain:"bundeswehrkarriere.de",color:"#3d4a32"},
+    {id:"31-UG",name:"Continentale Versicherung",addr:"Ruhrallee 92, 44139 Dortmund",url:"https://www.continentale.de/karriere",domain:"continentale.de",color:"#004e9e"},
+    {id:"32-UG",name:"Hauptzollamt Dortmund",addr:"Semerteichstraße 47-49, 44141 Dortmund",url:"https://www.zoll.de",domain:"zoll.de",color:"#0052a5"},
+    {id:"33-UG",name:"GfG · Gerätebau",addr:"Klönnestraße 99, 44143 Dortmund",url:"https://www.gfgsafety.com",domain:"gfgsafety.com",color:"#e30613"},
+    {id:"34-UG",name:"Apothekerkammer Westfalen-Lippe",addr:"Bismarckallee 25, 48151 Münster",url:"https://www.akwl.de",domain:"akwl.de",color:"#b91920"},
+    {id:"35-UG",name:"Handwerkskammer Dortmund",addr:"Ardeystraße 93, 44139 Dortmund",url:"https://www.hwk-do.de",domain:"hwk-do.de",color:"#004382"},
+    {id:"36-UG",name:"Zurbrüggen Wohn-Zentrum",addr:"Hans-Böckler-Str. 4, 59423 Unna",url:"https://www.zurbrueggen.de",domain:"zurbrueggen.de",color:"#e30613"},
+    {id:"37-UG",name:"Stiftung Bethel / Bethel.regional",addr:"Von-der-Tann-Str. 38, 44143 Dortmund",url:"https://www.bethel-regional.de",domain:"bethel.de",color:"#005aa0"},
+    {id:"38-UG",name:"DRK Blutspendedienst West",addr:"Feithstraße 180-188, 58097 Hagen",url:"https://www.blutspendedienst-west.de",domain:"blutspendedienst-west.de",color:"#e30613"},
+    {id:"39-UG",name:"Elmos Semiconductor",addr:"Heinrich-Hertz-Str. 1, 44227 Dortmund",url:"https://www.elmos.com",domain:"elmos.com",color:"#e2001a"},
+    {id:"40-UG",name:"INTEC Group",addr:"Taunusstraße 36, 80807 München",url:"https://intec.group",domain:"intec.group",color:"#1a3a6e"},
+    {id:"41-UG",name:"Amazon Logistik Dortmund",addr:"Kaltbandstraße 4, 44145 Dortmund",url:"https://amazon.jobs",domain:"amazon.com",color:"#ff9900"},
+    {id:"42-UG",name:"Sweco GmbH",addr:"Baseler Straße 10, 60329 Frankfurt",url:"https://www.sweco-gmbh.de",domain:"sweco-gmbh.de",color:"#2b2b2b"},
+    {id:"43-UG",name:"Thalia Bücher",addr:"Batheyer Str. 115-117, 58099 Hagen",url:"https://jobs.thalia.de",domain:"thalia.de",color:"#71b53c"},
+    {id:"45-UG",name:"E.u.r.o.Tec",addr:"Unter dem Hofe 5, 58099 Hagen",url:"https://www.eurotec.team",domain:"eurotec.team",color:"#e30613"},
+    {id:"46-UG",name:"GREEN IT Systemhaus",addr:"Heinrich-Hertz-Str. 6, 44227 Dortmund",url:"https://greenit.systems",domain:"greenit.systems",color:"#6ab023"},
+    {id:"47-UG",name:"Bundesministerium für Arbeit",addr:"Rochusstraße 1, 53123 Bonn",url:"https://www.bmas.de",domain:"bmas.de",color:"#000000"},
+    {id:"48-UG",name:"Woolworth",addr:"Mönninghoffs Feld 5, 59425 Dortmund",url:"https://www.woolworth.de/karriere",domain:"woolworth.de",color:"#e30613"},
+    {id:"50-UG",name:"Aufwind Jugendhilfe",addr:"Brennaborstraße 12, 44149 Dortmund",url:"https://www.aufwind-jugendhilfe.com",domain:"aufwind-jugendhilfe.com",color:"#00a2b3"},
+    {id:"51-UG",name:"Die Autobahn · Westfalen",addr:"Lilienthalstraße 5, 59065 Hamm",url:"https://www.autobahn.de",domain:"autobahn.de",color:"#004b82"},
+    {id:"52-UG",name:"alfatraining",addr:"Ruhrallee 9, 44139 Dortmund",url:"https://www.alfatraining.de",domain:"alfatraining.de",color:"#2a8fca"},
+    {id:"53-UG",name:"UNIFERM",addr:"Brede 4, 59368 Werne",url:"https://www.uniferm.de",domain:"uniferm.de",color:"#e7a600"},
+    {id:"54-UG",name:"IHK zu Dortmund",addr:"Märkische Straße 120, 44141 Dortmund",url:"https://dortmund.ihk24.de",domain:"ihk24.de",color:"#005aa0"},
+    {id:"55-UG",name:"Materna",addr:"Robert-Schuman-Str. 20, 44263 Dortmund",url:"https://www.materna.de",domain:"materna.de",color:"#e2001a"},
+    {id:"56-UG",name:"FC-Planung",addr:"Essener Straße 99, 46047 Oberhausen",url:"https://www.fc-gruppe.de",domain:"fc-gruppe.de",color:"#003c71"},
+    {id:"57-UG",name:"Kath. Hospitalverbund Hellweg",addr:"Obere Husemannstr. 2, 59423 Unna",url:"https://www.hospitalverbunt.de",domain:"hospitalverbunt.de",color:"#0078b4"},
+    {id:"58-UG",name:"Stadt Dortmund",addr:"Kronenburgallee 7, 44137 Dortmund",url:"https://www.dortmund.de/karriere",domain:"dortmund.de",color:"#e2001a"},
+    {id:"59-UG",name:"IU Internationale Hochschule",addr:"Lindemannstr. 79-81, 44137 Dortmund",url:"https://www.iu.de/campus/dortmund",domain:"iu.de",color:"#ff4d00"},
+    {id:"61-UG",name:"REDPATH DEILMANN",addr:"Haustenbecke 1, 44319 Dortmund",url:"https://karriere.redpathdeilmann.com",domain:"redpathdeilmann.com",color:"#c8102e"},
+    {id:"62-UG",name:"Bundeskriminalamt",addr:"Thaerstraße 11, 65193 Wiesbaden",url:"https://www.karriere.bka.de",domain:"bka.de",color:"#000000"},
+    {id:"65-UG",name:"Swiss Life Select",addr:"Holzstraße 2, 40221 Düsseldorf",url:"https://www.swisslife-select.de",domain:"swisslife-select.de",color:"#c8102e"},
+    {id:"66-UG",name:"Agentur für Arbeit Dortmund",addr:"Steinstraße 39, 44147 Dortmund",url:"https://www.arbeitsagentur.de/dortmund",domain:"arbeitsagentur.de",color:"#c8102e"},
+    {id:"67-UG",name:"BGW · Gesundheitsdienst",addr:"Pappelallee 33/35/37, 22089 Hamburg",url:"https://www.bgw-online.de/karriere",domain:"bgw-online.de",color:"#005aa0"},
+    {id:"68-UG",name:"TEDi",addr:"Brackeler Hellweg 301, 44309 Dortmund",url:"https://www.tedi.com",domain:"tedi.com",color:"#fdc600"},
+    {id:"69-UG",name:"Koch-Chemie",addr:"Einsteinstraße 42, 59423 Unna",url:"https://www.koch-chemie.com/de",domain:"koch-chemie.com",color:"#009640"},
+    {id:"71-UG",name:"DAA-Technikum",addr:"Auf der Union 10, 45141 Essen",url:"https://www.daa-technikum.de",domain:"daa-technikum.de",color:"#004b93"},
+    {id:"72-UG",name:"Omexom Hochspannung",addr:"Schulstraße 124, 29664 Walsrode",url:"https://www.omexom.de",domain:"omexom.de",color:"#e30613"},
+    {id:"74-UG",name:"FOM Hochschule",addr:"Hopfenstraße 6, 80335 München",url:"https://www.fom.de",domain:"fom.de",color:"#009640"},
+    {id:"75-UG",name:"rku.it",addr:"Westring 301, 44629 Herne",url:"https://www.rku-it.de",domain:"rku-it.de",color:"#004b82"},
+    {id:"76-UG",name:"Mary Kay · Anja Käßner",addr:"Hauptstraße 302, 53639 Königswinter",url:"https://www.marykay.de",domain:"marykay.de",color:"#e2a4c1"},
+    {id:"77-UG",name:"Diakonische Stiftung Wittekindshof",addr:"Zur Kirche 2, 32549 Volmerdingsen",url:"https://www.wittekindshof.de",domain:"wittekindshof.de",color:"#7fb538"},
+    {id:"78-UG",name:"Business Pros · photo & branding",addr:"Zur Höh 3, 96257 Marktgraitz",url:"https://www.business-pros.de",domain:"business-pros.de",color:"#2b2b2b"},
+    {id:"79-UG",name:"WISAG Gebäudetechnik",addr:"Wittekindstraße 30, 44139 Dortmund",url:"https://www.wisag.de",domain:"wisag.de",color:"#7fb538"},
+    {id:"80-UG",name:"AWO Unterbezirk Ruhr-Lippe-Ems",addr:"Unnaer Straße 29a, 59174 Kamen",url:"https://www.awo-rle.de/wegbegleiter",domain:"awo-rle.de",color:"#e30613"},
+    {id:"81-UG",name:"Deutsche Stammzellspenderdatei (DSD)",addr:"Altener Damm 50, 06847 Dessau-Roßlau",url:"https://www.deutsche-stammzellspenderdatei.de",domain:"deutsche-stammzellspenderdatei.de",color:"#c8102e"},
+    {id:"82-UG",name:"SIGNAL IDUNA",addr:"Joseph-Scherer-Straße 3, 44139 Dortmund",url:"https://karriere.signal-iduna.de",domain:"signal-iduna.de",color:"#00a0de"}
+  ];
+
+  document.title = `18. Jobmesse Dortmund — ${exhibitors.length} Exhibitors`;
+
+  const mono = n => {
+    const stop = new Set(["gmbh","co","kg","ag","se","mbh","&","und","für","fur","e.v.","ev","dortmund","west","nord","sud","süd","ost","der","die","das","·","-","|","/"]);
+    const words = n.replace(/[,·\-\/().|—]/g," ").split(/\s+/).filter(w=>w && !stop.has(w.toLowerCase()));
+    if(!words.length) return n.slice(0,2).toUpperCase();
+    if(words.length===1) return words[0].slice(0,2).toUpperCase();
+    return (words[0][0]+words[1][0]).toUpperCase();
+  };
+
+  const grid = document.getElementById("grid");
+  const arrow = `<svg class="card-cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>`;
+
+  exhibitors.forEach((e,i)=>{
+    const a = document.createElement("a");
+    a.className = "card";
+    a.href = e.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.style.animationDelay = (i*18)+"ms";
+    a.style.setProperty('--card-accent', e.color);
+    const monoStr = mono(e.name);
+
+    // Multi-source logo cascade: Clearbit → DuckDuckGo → Google favicon → monogram
+    const s1 = `https://logo.clearbit.com/${e.domain}?size=400`;
+    const s2 = `https://icons.duckduckgo.com/ip3/${e.domain}.ico`;
+    const s3 = `https://www.google.com/s2/favicons?domain=${e.domain}&sz=128`;
+
+    a.innerHTML = `
+      <div class="accent-bar"></div>
+      <div class="card-top">
+        <span class="card-id">${e.id}</span>
+      </div>
+      <div class="logo-box">
+        <img src="${s1}" alt="${e.name} logo" loading="lazy"
+             data-fallback-2="${s2}" data-fallback-3="${s3}" />
+        <span class="monogram" style="display:none">${monoStr}</span>
+        <span class="monogram-sub" style="display:none">${e.domain}</span>
+      </div>
+      <div class="card-bottom">
+        <div class="card-name">${e.name}</div>
+        <div class="card-addr">${e.addr}</div>
+        <div class="card-cta">
+          <span>Visit →</span>
+          ${arrow}
+        </div>
+      </div>
+    `;
+
+    // Attach error cascade: try each source in turn, finally show monogram
+    const img = a.querySelector('img');
+    let stage = 0;
+    img.addEventListener('error', () => {
+      stage++;
+      if (stage === 1) img.src = img.dataset.fallback2;
+      else if (stage === 2) img.src = img.dataset.fallback3;
+      else {
+        img.style.display = 'none';
+        a.querySelector('.monogram').style.display = 'block';
+        a.querySelector('.monogram-sub').style.display = 'block';
+      }
+    });
+
+    grid.appendChild(a);
+  });
+
+  // ---------- search / filter ----------
+  const searchInput = document.getElementById('searchInput');
+  const searchClear = document.getElementById('searchClear');
+  const cityFilter = document.getElementById('cityFilter');
+  const noResultsMsg = document.createElement('div');
+  noResultsMsg.className = 'no-results';
+  noResultsMsg.style.display = 'none';
+  noResultsMsg.innerHTML = `No companies match your filters.<span class="count" id="noResultsTerm"></span>`;
+  grid.appendChild(noResultsMsg);
+
+  // Extract city from address (format: "Street, PLZ City")
+  const extractCity = addr => {
+    const parts = addr.split(',');
+    const last = parts[parts.length - 1].trim();
+    // Strip leading postal code like "44139 "
+    return last.replace(/^\d{5}\s*/, '').trim();
+  };
+
+  // Attach city data to each card and count per-city occurrences
+  const cityCounts = {};
+  const cards = grid.querySelectorAll('.card');
+  exhibitors.forEach((e, i) => {
+    const city = extractCity(e.addr);
+    cards[i].dataset.city = city;
+    cityCounts[city] = (cityCounts[city] || 0) + 1;
+  });
+
+  // Populate dropdown, sorted by count desc then alphabetically
+  const cities = Object.keys(cityCounts).sort((a, b) => {
+    if (cityCounts[b] !== cityCounts[a]) return cityCounts[b] - cityCounts[a];
+    return a.localeCompare(b);
+  });
+  cities.forEach(city => {
+    const opt = document.createElement('option');
+    opt.value = city;
+    opt.textContent = `${city} (${cityCounts[city]})`;
+    cityFilter.appendChild(opt);
+  });
+
+  const applyFilters = () => {
+    const q = searchInput.value.trim().toLowerCase();
+    const selectedCity = cityFilter.value;
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const name = card.querySelector('.card-name').textContent.toLowerCase();
+      const addr = card.querySelector('.card-addr').textContent.toLowerCase();
+      const id = card.querySelector('.card-id').textContent.toLowerCase();
+      const city = card.dataset.city;
+
+      const textMatch = !q || name.includes(q) || addr.includes(q) || id.includes(q);
+      const cityMatch = !selectedCity || city === selectedCity;
+
+      const visible = textMatch && cityMatch;
+      card.style.display = visible ? '' : 'none';
+      if (visible) visibleCount++;
+    });
+
+    if (visibleCount === 0 && (q || selectedCity)) {
+      noResultsMsg.style.display = 'block';
+      const parts = [];
+      if (q) parts.push(`"${searchInput.value}"`);
+      if (selectedCity) parts.push(`city: ${selectedCity}`);
+      document.getElementById('noResultsTerm').textContent = `— filters: ${parts.join(' · ')}`;
+    } else {
+      noResultsMsg.style.display = 'none';
+    }
+
+    searchClear.classList.toggle('visible', q.length > 0);
+    cityFilter.classList.toggle('active', selectedCity !== '');
+  };
+
+  searchInput.addEventListener('input', applyFilters);
+  cityFilter.addEventListener('change', applyFilters);
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    applyFilters();
+    searchInput.focus();
+  });
+  searchInput.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      searchInput.value = '';
+      applyFilters();
+      searchInput.blur();
+    }
+  });
+</script>
+</body>
+</html>
